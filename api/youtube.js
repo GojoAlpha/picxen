@@ -1,6 +1,6 @@
 // Vercel serverless function. The key lives in the YOUTUBE_API_KEY environment variable.
 module.exports = async (req, res) => {
-  const key = process.env.AIzaSyCbcJF_H7l3EqhVAh5EkGPSmef4fg5sRuM;
+  const key = process.env.YOUTUBE_API_KEY;
   if (!key) return res.status(500).json({ error: { message: 'Server key is not set' } });
   const q = String(req.query.q || 'viral shorts').slice(0, 100);
   const p = new URLSearchParams({
